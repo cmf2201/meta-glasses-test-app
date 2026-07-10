@@ -1,0 +1,7 @@
+{
+  "name": "Compass",
+  "short_name": "Compass",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00d4ff"
+}

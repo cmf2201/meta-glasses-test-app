@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 600px;
+  height: 600px;
+  overflow: hidden;
+  background: #000;
+  color: #e6faff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.screen {
+  width: 600px;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.hidden {
+  display: none;
+}
+
+.focusable {
+  min-height: 88px;
+  min-width: 220px;
+  font-size: 28px;
+  background: #111;
+  color: #e6faff;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  transition: all 150ms ease;
+}
+
+.focusable:focus {
+  outline: none;
+  border-color: #00d4ff;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+}
+
+#needle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid rgba(0, 212, 255, 0.2);
+  position: relative;
+}
+
+#needle::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  width: 4px;
+  height: 70px;
+  background: #00d4ff;
+  transform-origin: bottom center;
+  transform: translateX(-50%) rotate(var(--rot, 0deg));
+}
+
+#heading-degrees {
+  font-size: 88px;
+  font-weight: 600;
+}
+
+#heading-cardinal {
+  font-size: 32px;
+  letter-spacing: 4px;
+  color: #00d4ff;
+}
